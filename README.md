@@ -1,20 +1,13 @@
 # Triple Peaks Coffee Shop
 
-This is the second project of the fulltime Software Engineering program at TripleTen. It was created using HTML and CSS, based on the design brief.
+Triple Peaks Coffee Shop is an HTML and CSS landing page with recipes, a menu and a reservation form. It was built from a design brief for the TripleTen Software Engineering program.
 
-## Project features
+## Features
 
-- Semantic HTML5
-- Flexbox
-- Positioning
-- Flat BEM file structure
-- A custom form
-- CSS animation and transform
+The page uses semantic HTML, Flexbox, positioning, a flat BEM file structure, and CSS animations and transforms.
 
-## Plan on improving the project
+The reservation form is a frontend demonstration; this repository does not include a reservation service.
 
-- Improve class naming
-- Improve video and image loading times
-- Make sure layout works on smaller screens
-- Add Javascript to improve overall design
-- Add page color transitions
+## Run locally
+
+Clone or download the repository and open `index.html` in a browser. The page uses the included styles and image assets.
